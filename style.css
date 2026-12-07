@@ -7,7 +7,7 @@
 }
 body{
   min-height: 100vh;
-  background-image: url("assets/bg.svg");
+  background-image: url("https://raw.githubusercontent.com/ryuskyZ/Jiro-Store/58ef1a8dbd4882dac4c69be3d12fb68dda74448a/Assets/bg.svg");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
